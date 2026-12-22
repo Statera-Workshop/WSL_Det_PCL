@@ -1,0 +1,17 @@
+{
+ "name": "wsod_pcl",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mAP50 above objectness alone",
+ "metric": "val mAP50 (Car, Pedestrian, Cyclist)",
+ "value": 0.0025,
+ "chance": 0.0002,
+ "first10_loss": 0.78006,
+ "last10_loss": 0.22834,
+ "gpu_h": 0.115,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 11:04",
+ "notes": "PCL (Tang et al. 2018): refinement with proposal clusters - cluster centres = top proposals per present class after NMS 0.4 (up to 3), members by IoU >= 0.5, cluster-level loss on the mean member probability; CorLoc (val, present classes) 0.038; 5011 train frames with image-level labels, 6000 steps; seed 777"
+}
